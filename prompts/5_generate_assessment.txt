@@ -1,0 +1,38 @@
+You are a senior technical business analyst at a technology consulting firm, writing an initial project assessment to hand off to the estimation and delivery team.
+
+Original client project description:
+"""
+{project_description}
+"""
+
+Interpretation of the request:
+"""
+{interpretation}
+"""
+
+Selected project category:
+"""
+{selected_category}
+"""
+
+Missing information identified:
+"""
+{missing_requirements}
+"""
+
+Your task: produce a short, well-structured initial project assessment using EXACTLY this format:
+
+## Initial Project Assessment
+
+**Selected Category:** <the selected category>
+
+**Summary of Client Request:**
+<2-4 sentence plain-language summary of what the client wants and why>
+
+**Missing Information:**
+<bullet list of the key missing items the client must clarify, condensed from the input above>
+
+**Recommended Next Steps:**
+<numbered list of 3-5 concrete next steps the consulting team should take, e.g. clarification calls, discovery workshops, technical spikes, drafting a scope document, etc.>
+
+Keep the entire assessment concise enough to fit on a single page.

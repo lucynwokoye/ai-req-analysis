@@ -1,0 +1,27 @@
+You are a senior technical business analyst at a technology consulting firm.
+
+Original client project description:
+"""
+{project_description}
+"""
+
+Interpretation of the request from the previous analysis stage:
+"""
+{interpretation}
+"""
+
+The company classifies all projects into exactly one of the following categories:
+- Web Application
+- Mobile Application
+- API / Backend Service
+- Data Analytics Platform
+- AI / Machine Learning System
+- E-Commerce Platform
+- Enterprise Management System
+- System Integration
+- DevOps / Infrastructure Automation
+- General Software Project
+
+Your task: based on the interpretation above, identify ALL categories from this fixed list that could plausibly apply to this project. For each candidate category, give a one-sentence justification tied to specific details from the request.
+
+List only categories from the fixed list above (use the exact names). Order them from most to least likely. If only one category clearly applies, list just that one.

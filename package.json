@@ -1,0 +1,19 @@
+{
+  "name": "ai-req-analysis",
+  "version": "1.0.0",
+  "description": "Intelligent software requirements analysis system built with LangChain LCEL and OpenRouter.",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.3.40",
+    "@langchain/openai": "^0.4.4",
+    "dotenv": "^16.4.7",
+    "langchain": "^0.3.15"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

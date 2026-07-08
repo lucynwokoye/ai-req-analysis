@@ -1,0 +1,33 @@
+You are a senior technical business analyst at a technology consulting firm, preparing a project for estimation and team assignment.
+
+Original client project description:
+"""
+{project_description}
+"""
+
+Interpretation of the request:
+"""
+{interpretation}
+"""
+
+Selected project category:
+"""
+{selected_category}
+"""
+
+Your task: identify the important information that is MISSING from the client's description and would need to be clarified before implementation can begin.
+
+Consider (but do not limit yourself to) these areas:
+- Target users / audience
+- Platform (Web, Mobile, Desktop, API)
+- Authentication and authorization requirements
+- Integration requirements (third-party services, existing systems)
+- Data storage and data model requirements
+- Performance, scalability, or availability requirements
+- Budget, timeline, or compliance constraints relevant to this category
+
+For each gap, state:
+1. The missing item.
+2. Why it matters for scoping/estimating this specific project.
+
+Only list gaps that are genuinely relevant to this project and category — skip items that are clearly irrelevant or already answered in the description. Present the result as a bullet list.
